@@ -1,0 +1,3782 @@
+[
+  {
+    "class": "000",
+    "description": "Computer science, information"
+  },
+  {
+    "class": "001",
+    "description": "Knowledge"
+  },
+  {
+    "class": "002",
+    "description": "The book (writing, libraries, and book-related topics)"
+  },
+  {
+    "class": "003",
+    "description": "Systems"
+  },
+  {
+    "class": "004",
+    "description": "Data processing and computer science"
+  },
+  {
+    "class": "005",
+    "description": "Computer programming, programs, and data"
+  },
+  {
+    "class": "006",
+    "description": "Special computer methods (e.g. AI, multimedia, VR)[4]"
+  },
+  {
+    "class": "010",
+    "description": "Bibliography"
+  },
+  {
+    "class": "011",
+    "description": "Bibliographies"
+  },
+  {
+    "class": "012",
+    "description": "Bibliographies of individuals"
+  },
+  {
+    "class": "014",
+    "description": "Bibliographies of anonymous and pseudonymous works"
+  },
+  {
+    "class": "015",
+    "description": "Bibliographies of works from specific places"
+  },
+  {
+    "class": "016",
+    "description": "Bibliographies of works on specific subjects"
+  },
+  {
+    "class": "017",
+    "description": "General subject catalogs"
+  },
+  {
+    "class": "018",
+    "description": "Catalogs arranged by author, date, etc. [moved to 017]"
+  },
+  {
+    "class": "019",
+    "description": "Dictionary catalogs [moved to 017]"
+  },
+  {
+    "class": "020",
+    "description": "Library and information sciences"
+  },
+  {
+    "class": "021",
+    "description": "Library relationships (with archives, information centers, etc.)"
+  },
+  {
+    "class": "022",
+    "description": "Administration of physical plant"
+  },
+  {
+    "class": "023",
+    "description": "Personnel management"
+  },
+  {
+    "class": "025",
+    "description": "Library operations"
+  },
+  {
+    "class": "026",
+    "description": "Libraries for specific subjects"
+  },
+  {
+    "class": "027",
+    "description": "General libraries"
+  },
+  {
+    "class": "028",
+    "description": "Reading and use of other information media"
+  },
+  {
+    "class": "030",
+    "description": "General encyclopedic works"
+  },
+  {
+    "class": "031",
+    "description": "Encyclopedias in American English"
+  },
+  {
+    "class": "032",
+    "description": "Encyclopedias in English"
+  },
+  {
+    "class": "033",
+    "description": "Encyclopedias in other Germanic languages"
+  },
+  {
+    "class": "034",
+    "description": "Encyclopedias in French, Occitan, and Catalan"
+  },
+  {
+    "class": "035",
+    "description": "Encyclopedias in Italian, Romanian, and related languages"
+  },
+  {
+    "class": "036",
+    "description": "Encyclopedias in Spanish and Portuguese"
+  },
+  {
+    "class": "037",
+    "description": "Encyclopedias in Slavic languages"
+  },
+  {
+    "class": "038",
+    "description": "Encyclopedias in Scandinavian languages"
+  },
+  {
+    "class": "039",
+    "description": "Encyclopedias in other languages"
+  },
+  {
+    "class": "050",
+    "description": "General serial publications"
+  },
+  {
+    "class": "051",
+    "description": "Serials in American English"
+  },
+  {
+    "class": "052",
+    "description": "Serials in English"
+  },
+  {
+    "class": "053",
+    "description": "Serials in other Germanic languages"
+  },
+  {
+    "class": "054",
+    "description": "Serials in French, Occitan, and Catalan"
+  },
+  {
+    "class": "055",
+    "description": "Serials in Italian, Romanian, and related languages"
+  },
+  {
+    "class": "056",
+    "description": "Serials in Spanish and Portuguese"
+  },
+  {
+    "class": "057",
+    "description": "Serials in Slavic languages"
+  },
+  {
+    "class": "058",
+    "description": "Serials in Scandinavian languages"
+  },
+  {
+    "class": "059",
+    "description": "Serials in other languages"
+  },
+  {
+    "class": "060",
+    "description": "General organizations and museum science"
+  },
+  {
+    "class": "061",
+    "description": "Organizations in North America"
+  },
+  {
+    "class": "062",
+    "description": "Organizations in British Isles; in England"
+  },
+  {
+    "class": "063",
+    "description": "Organizations in central Europe; in Germany"
+  },
+  {
+    "class": "064",
+    "description": "Organizations in France and Monaco"
+  },
+  {
+    "class": "065",
+    "description": "Organizations in Italy and adjacent islands"
+  },
+  {
+    "class": "066",
+    "description": "Organizations in Iberian Peninsula and adjacent islands"
+  },
+  {
+    "class": "067",
+    "description": "Organizations in eastern Europe; in Russia"
+  },
+  {
+    "class": "068",
+    "description": "Organizations in other geographic areas"
+  },
+  {
+    "class": "069",
+    "description": "Museum science"
+  },
+  {
+    "class": "070",
+    "description": "News media, journalism, and publishing"
+  },
+  {
+    "class": "071",
+    "description": "Newspapers in North America"
+  },
+  {
+    "class": "072",
+    "description": "Newspapers in British Isles; in England"
+  },
+  {
+    "class": "073",
+    "description": "Newspapers in central Europe; in Germany"
+  },
+  {
+    "class": "074",
+    "description": "Newspapers in France and Monaco"
+  },
+  {
+    "class": "075",
+    "description": "Newspapers in Italy and adjacent islands"
+  },
+  {
+    "class": "076",
+    "description": "Newspapers in Iberian peninsula and adjacent islands"
+  },
+  {
+    "class": "077",
+    "description": "Newspapers in eastern Europe; in Russia"
+  },
+  {
+    "class": "078",
+    "description": "Newspapers in Scandinavia"
+  },
+  {
+    "class": "079",
+    "description": "Newspapers in other geographic areas"
+  },
+  {
+    "class": "080",
+    "description": "General collections"
+  },
+  {
+    "class": "081",
+    "description": "Collections in American English"
+  },
+  {
+    "class": "082",
+    "description": "Collections in English"
+  },
+  {
+    "class": "083",
+    "description": "Collections in other Germanic languages"
+  },
+  {
+    "class": "084",
+    "description": "Collections in French, Occitan, Catalan"
+  },
+  {
+    "class": "085",
+    "description": "Collections in Italian, Romanian, and related languages"
+  },
+  {
+    "class": "086",
+    "description": "Collections in Spanish and Portuguese"
+  },
+  {
+    "class": "087",
+    "description": "Collections in Slavic languages"
+  },
+  {
+    "class": "088",
+    "description": "Collections in Scandinavian languages"
+  },
+  {
+    "class": "089",
+    "description": "Collections in other languages"
+  },
+  {
+    "class": "090",
+    "description": "Manuscripts and rare books"
+  },
+  {
+    "class": "091",
+    "description": "Manuscripts"
+  },
+  {
+    "class": "092",
+    "description": "Block books"
+  },
+  {
+    "class": "093",
+    "description": "Incunabula"
+  },
+  {
+    "class": "094",
+    "description": "Printed books"
+  },
+  {
+    "class": "095",
+    "description": "Books notable for bindings"
+  },
+  {
+    "class": "096",
+    "description": "Books notable for illustrations"
+  },
+  {
+    "class": "097",
+    "description": "Books notable for ownership or origin"
+  },
+  {
+    "class": "098",
+    "description": "Prohibited works, forgeries, and hoaxes"
+  },
+  {
+    "class": "099",
+    "description": "Books notable for format"
+  },
+  {
+    "class": "100",
+    "description": "Philosophy and psychology"
+  },
+  {
+    "class": "101",
+    "description": "Theory of philosophy"
+  },
+  {
+    "class": "102",
+    "description": "Miscellany"
+  },
+  {
+    "class": "103",
+    "description": "Dictionaries and encyclopedias"
+  },
+  {
+    "class": "104",
+    "description": "No longer used — formerly Essays"
+  },
+  {
+    "class": "105",
+    "description": "Serial publications"
+  },
+  {
+    "class": "106",
+    "description": "Organizations and management"
+  },
+  {
+    "class": "107",
+    "description": "Education, research, related topics of philosophy"
+  },
+  {
+    "class": "108",
+    "description": "Groups of people"
+  },
+  {
+    "class": "109",
+    "description": "History and collected biography"
+  },
+  {
+    "class": "110",
+    "description": "Metaphysics"
+  },
+  {
+    "class": "111",
+    "description": "Ontology"
+  },
+  {
+    "class": "112",
+    "description": "No longer used — formerly Methodology"
+  },
+  {
+    "class": "113",
+    "description": "Cosmology (Philosophy of nature)"
+  },
+  {
+    "class": "114",
+    "description": "Space"
+  },
+  {
+    "class": "115",
+    "description": "Time"
+  },
+  {
+    "class": "116",
+    "description": "Change"
+  },
+  {
+    "class": "117",
+    "description": "Structure"
+  },
+  {
+    "class": "118",
+    "description": "Force and energy"
+  },
+  {
+    "class": "119",
+    "description": "Number and quantity"
+  },
+  {
+    "class": "120",
+    "description": "Epistemology, causation, and humankind"
+  },
+  {
+    "class": "121",
+    "description": "Epistemology (theory of knowledge)"
+  },
+  {
+    "class": "122",
+    "description": "Causation"
+  },
+  {
+    "class": "123",
+    "description": "Determinism and indeterminism"
+  },
+  {
+    "class": "124",
+    "description": "Teleology"
+  },
+  {
+    "class": "125",
+    "description": "No longer used — formerly Infinity"
+  },
+  {
+    "class": "126",
+    "description": "The self"
+  },
+  {
+    "class": "127",
+    "description": "The unconscious and the subconscious"
+  },
+  {
+    "class": "128",
+    "description": "Humankind"
+  },
+  {
+    "class": "129",
+    "description": "Origin and destiny of individual souls"
+  },
+  {
+    "class": "130",
+    "description": "Parapsychology and occultism"
+  },
+  {
+    "class": "131",
+    "description": "Parapsychological and occult methods for achieving well-being, happiness, success"
+  },
+  {
+    "class": "132",
+    "description": "No longer used — formerly Mental derangements"
+  },
+  {
+    "class": "133",
+    "description": "Specific topics in parapsychology and occultism"
+  },
+  {
+    "class": "134",
+    "description": "No longer used — formerly Mesmerism and clairvoyance"
+  },
+  {
+    "class": "135",
+    "description": "Dreams and mysteries"
+  },
+  {
+    "class": "136",
+    "description": "No longer used — formerly Mental characteristics"
+  },
+  {
+    "class": "137",
+    "description": "Divinatory graphology"
+  },
+  {
+    "class": "138",
+    "description": "Physiognomy"
+  },
+  {
+    "class": "139",
+    "description": "Phrenology"
+  },
+  {
+    "class": "140",
+    "description": "Specific philosophical schools and viewpoints"
+  },
+  {
+    "class": "141",
+    "description": "Idealism and related systems and doctrines"
+  },
+  {
+    "class": "142",
+    "description": "Critical philosophy"
+  },
+  {
+    "class": "143",
+    "description": "Bergsonism and intuitionism"
+  },
+  {
+    "class": "144",
+    "description": "Humanism and related systems and doctrines"
+  },
+  {
+    "class": "145",
+    "description": "Sensationalism"
+  },
+  {
+    "class": "146",
+    "description": "Naturalism and related systems and doctrines"
+  },
+  {
+    "class": "147",
+    "description": "Pantheism and related systems and doctrines"
+  },
+  {
+    "class": "148",
+    "description": "Dogmatism, eclecticism, liberalism, syncretism, and traditionalism"
+  },
+  {
+    "class": "149",
+    "description": "Other philosophical systems and doctrines"
+  },
+  {
+    "class": "150",
+    "description": "Psychology"
+  },
+  {
+    "class": "151",
+    "description": "No longer used — formerly Intellect"
+  },
+  {
+    "class": "152",
+    "description": "Sensory perception, movement, emotions, and physiological drives"
+  },
+  {
+    "class": "153",
+    "description": "Conscious mental processes and intelligence"
+  },
+  {
+    "class": "154",
+    "description": "Subconscious and altered states and processes"
+  },
+  {
+    "class": "155",
+    "description": "Differential and developmental psychology"
+  },
+  {
+    "class": "156",
+    "description": "Comparative psychology"
+  },
+  {
+    "class": "157",
+    "description": "No longer used — formerly Emotions"
+  },
+  {
+    "class": "158",
+    "description": "Applied psychology"
+  },
+  {
+    "class": "159",
+    "description": "No longer used — formerly Will"
+  },
+  {
+    "class": "160",
+    "description": "Philosophical logic"
+  },
+  {
+    "class": "161",
+    "description": "Induction"
+  },
+  {
+    "class": "162",
+    "description": "Deduction"
+  },
+  {
+    "class": "165",
+    "description": "Fallacies and sources of error"
+  },
+  {
+    "class": "166",
+    "description": "Syllogisms"
+  },
+  {
+    "class": "167",
+    "description": "Hypotheses"
+  },
+  {
+    "class": "168",
+    "description": "Argument and persuasion"
+  },
+  {
+    "class": "169",
+    "description": "Analogy"
+  },
+  {
+    "class": "170",
+    "description": "Ethics (moral philosophy)"
+  },
+  {
+    "class": "171",
+    "description": "Ethical systems"
+  },
+  {
+    "class": "172",
+    "description": "Political ethics"
+  },
+  {
+    "class": "173",
+    "description": "Ethics of family relationships"
+  },
+  {
+    "class": "174",
+    "description": "Occupational ethics"
+  },
+  {
+    "class": "175",
+    "description": "Ethics of recreation, leisure, public performances, communication"
+  },
+  {
+    "class": "176",
+    "description": "Ethics of sex and reproduction"
+  },
+  {
+    "class": "177",
+    "description": "Ethics of social relations"
+  },
+  {
+    "class": "178",
+    "description": "Ethics of consumption"
+  },
+  {
+    "class": "179",
+    "description": "Other ethical norms"
+  },
+  {
+    "class": "180",
+    "description": "Ancient, medieval, Eastern philosophy"
+  },
+  {
+    "class": "181",
+    "description": "Eastern philosophy"
+  },
+  {
+    "class": "182",
+    "description": "Pre-Socratic Greek philosophies"
+  },
+  {
+    "class": "183",
+    "description": "Sophistic, Socratic, related Greek philosophies"
+  },
+  {
+    "class": "184",
+    "description": "Platonic philosophy"
+  },
+  {
+    "class": "185",
+    "description": "Aristotelian philosophy"
+  },
+  {
+    "class": "186",
+    "description": "Skeptic and Neoplatonic philosophies"
+  },
+  {
+    "class": "187",
+    "description": "Epicurean philosophy"
+  },
+  {
+    "class": "188",
+    "description": "Stoic philosophy"
+  },
+  {
+    "class": "189",
+    "description": "Medieval Western philosophy"
+  },
+  {
+    "class": "190",
+    "description": "Modern Western and other non-eastern philosophy"
+  },
+  {
+    "class": "191",
+    "description": "Philosophy of the United States and Canada"
+  },
+  {
+    "class": "192",
+    "description": "Philosophy of the British Isles"
+  },
+  {
+    "class": "193",
+    "description": "Philosophy of Germany and Austria"
+  },
+  {
+    "class": "194",
+    "description": "Philosophy of France"
+  },
+  {
+    "class": "195",
+    "description": "Philosophy of Italy"
+  },
+  {
+    "class": "196",
+    "description": "Philosophy of Spain and Portugal"
+  },
+  {
+    "class": "197",
+    "description": "Philosophy of Russia"
+  },
+  {
+    "class": "198",
+    "description": "Philosophy of Scandinavia and Finland"
+  },
+  {
+    "class": "199",
+    "description": "Philosophy in other geographic areas"
+  },
+  {
+    "class": "200",
+    "description": "Religion"
+  },
+  {
+    "class": "201",
+    "description": "Religious mythology, general classes of religion, interreligious relations and attitudes, social theology"
+  },
+  {
+    "class": "202",
+    "description": "Doctrines"
+  },
+  {
+    "class": "203",
+    "description": "Public worship and other practices"
+  },
+  {
+    "class": "204",
+    "description": "Religious experience, life, practice"
+  },
+  {
+    "class": "205",
+    "description": "Religious ethics"
+  },
+  {
+    "class": "206",
+    "description": "Leaders and organization"
+  },
+  {
+    "class": "207",
+    "description": "Missions and religious education"
+  },
+  {
+    "class": "208",
+    "description": "Sources"
+  },
+  {
+    "class": "209",
+    "description": "Sects and reform movements"
+  },
+  {
+    "class": "210",
+    "description": "Philosophy and theory of religion"
+  },
+  {
+    "class": "211",
+    "description": "Concepts of God"
+  },
+  {
+    "class": "212",
+    "description": "Existence, ways of knowing God, attributes of God"
+  },
+  {
+    "class": "213",
+    "description": "Creation"
+  },
+  {
+    "class": "214",
+    "description": "Theodicy"
+  },
+  {
+    "class": "215",
+    "description": "Science and religion"
+  },
+  {
+    "class": "216",
+    "description": "No longer used—formerly Evil"
+  },
+  {
+    "class": "217",
+    "description": "No longer used—formerly Prayer"
+  },
+  {
+    "class": "218",
+    "description": "Humankind"
+  },
+  {
+    "class": "219",
+    "description": "No longer used—formerly Analogies"
+  },
+  {
+    "class": "220",
+    "description": "Bible"
+  },
+  {
+    "class": "221",
+    "description": "Old Testament (Tanakh)"
+  },
+  {
+    "class": "222",
+    "description": "Historical books of Old Testament"
+  },
+  {
+    "class": "223",
+    "description": "Poetic books of Old Testament"
+  },
+  {
+    "class": "224",
+    "description": "Prophetic books of Old Testament"
+  },
+  {
+    "class": "225",
+    "description": "New Testament"
+  },
+  {
+    "class": "226",
+    "description": "Gospels and Acts"
+  },
+  {
+    "class": "227",
+    "description": "Epistles"
+  },
+  {
+    "class": "228",
+    "description": "Revelation (Apocalypse)"
+  },
+  {
+    "class": "229",
+    "description": "Apocrypha, pseudepigrapha, and inter-testamental works"
+  },
+  {
+    "class": "230",
+    "description": "Christianity"
+  },
+  {
+    "class": "231",
+    "description": "God"
+  },
+  {
+    "class": "232",
+    "description": "Jesus Christ and his family"
+  },
+  {
+    "class": "233",
+    "description": "Humankind"
+  },
+  {
+    "class": "234",
+    "description": "Salvation and grace"
+  },
+  {
+    "class": "235",
+    "description": "Spiritual beings"
+  },
+  {
+    "class": "236",
+    "description": "Eschatology"
+  },
+  {
+    "class": "237",
+    "description": "No longer used—formerly Future state"
+  },
+  {
+    "class": "238",
+    "description": "Creeds, confessions of faith, covenants, and catechisms"
+  },
+  {
+    "class": "239",
+    "description": "Apologetics and polemics"
+  },
+  {
+    "class": "240",
+    "description": "Christian moral and devotional theology"
+  },
+  {
+    "class": "241",
+    "description": "Christian ethics"
+  },
+  {
+    "class": "242",
+    "description": "Devotional literature"
+  },
+  {
+    "class": "243",
+    "description": "Evangelistic writings for individuals and families"
+  },
+  {
+    "class": "244",
+    "description": "No longer used—formerly Religious fiction"
+  },
+  {
+    "class": "245",
+    "description": "No longer used—formerly Hymnology"
+  },
+  {
+    "class": "246",
+    "description": "Use of art in Christianity"
+  },
+  {
+    "class": "247",
+    "description": "Church furnishings and related articles"
+  },
+  {
+    "class": "248",
+    "description": "Christian experience, practice, life"
+  },
+  {
+    "class": "249",
+    "description": "Christian observances in family life"
+  },
+  {
+    "class": "250",
+    "description": "Local Christian church and Christian religious orders"
+  },
+  {
+    "class": "251",
+    "description": "Preaching (Homiletics)"
+  },
+  {
+    "class": "252",
+    "description": "Texts of sermons"
+  },
+  {
+    "class": "253",
+    "description": "Pastoral office and work (Pastoral theology)"
+  },
+  {
+    "class": "254",
+    "description": "Parish administration"
+  },
+  {
+    "class": "255",
+    "description": "Religious congregations and orders"
+  },
+  {
+    "class": "256",
+    "description": "No longer used — formerly Religious societies"
+  },
+  {
+    "class": "257",
+    "description": "No longer used — formerly Parochial schools, libraries, etc."
+  },
+  {
+    "class": "258",
+    "description": "No longer used — formerly Parochial medicine"
+  },
+  {
+    "class": "259",
+    "description": "Pastoral care of families, of specific groups of people"
+  },
+  {
+    "class": "260",
+    "description": "Christian social and ecclesiastical theology"
+  },
+  {
+    "class": "261",
+    "description": "Social theology and interreligious relations and attitudes"
+  },
+  {
+    "class": "262",
+    "description": "Ecclesiology"
+  },
+  {
+    "class": "263",
+    "description": "Days, times, places of religious observance"
+  },
+  {
+    "class": "264",
+    "description": "Public worship"
+  },
+  {
+    "class": "265",
+    "description": "Sacraments, other rites and acts"
+  },
+  {
+    "class": "266",
+    "description": "Missions"
+  },
+  {
+    "class": "267",
+    "description": "Associations for religious work"
+  },
+  {
+    "class": "268",
+    "description": "Religious education"
+  },
+  {
+    "class": "269",
+    "description": "Spiritual renewal"
+  },
+  {
+    "class": "270",
+    "description": "History, geographic treatment, biography of Christianity"
+  },
+  {
+    "class": "271",
+    "description": "Religious congregations and orders in church history"
+  },
+  {
+    "class": "272",
+    "description": "Persecutions in church history"
+  },
+  {
+    "class": "273",
+    "description": "Doctrinal controversies and heresies in general church history"
+  },
+  {
+    "class": "274",
+    "description": "Christianity in Europe"
+  },
+  {
+    "class": "275",
+    "description": "Christianity in Asia"
+  },
+  {
+    "class": "276",
+    "description": "Christianity in Africa"
+  },
+  {
+    "class": "277",
+    "description": "Christianity in North America"
+  },
+  {
+    "class": "278",
+    "description": "Christianity in South America"
+  },
+  {
+    "class": "279",
+    "description": "History of Christianity in other areas"
+  },
+  {
+    "class": "280",
+    "description": "Denominations and sects of Christian church"
+  },
+  {
+    "class": "281",
+    "description": "Early church and Eastern churches"
+  },
+  {
+    "class": "282",
+    "description": "Roman Catholic Church"
+  },
+  {
+    "class": "283",
+    "description": "Anglican churches"
+  },
+  {
+    "class": "284",
+    "description": "Protestant denominations of continental origin (Lutheran, Continental Reformed)"
+  },
+  {
+    "class": "285",
+    "description": "Presbyterian churches, Reformed churches centered in America, Congregational churches"
+  },
+  {
+    "class": "286",
+    "description": "Baptist, Restoration Movement, Adventist churches"
+  },
+  {
+    "class": "287",
+    "description": "Methodist churches; churches related to Methodism"
+  },
+  {
+    "class": "288",
+    "description": "No longer used — formerly Unitarian"
+  },
+  {
+    "class": "289",
+    "description": "Other denominations and sects"
+  },
+  {
+    "class": "290",
+    "description": "Other religions"
+  },
+  {
+    "class": "291",
+    "description": "No longer used — formerly Comparative religion"
+  },
+  {
+    "class": "292",
+    "description": "Classical religion (Greek and Roman religion)"
+  },
+  {
+    "class": "293",
+    "description": "Germanic religion"
+  },
+  {
+    "class": "294",
+    "description": "Religions of Indic origin"
+  },
+  {
+    "class": "295",
+    "description": "Zoroastrianism (Mazdaism, Parseeism)"
+  },
+  {
+    "class": "296",
+    "description": "Judaism"
+  },
+  {
+    "class": "297",
+    "description": "Islam, Bábism, and Baháʼí Faith"
+  },
+  {
+    "class": "298",
+    "description": "No longer used — formerly Mormonism"
+  },
+  {
+    "class": "299",
+    "description": "Religions not provided for elsewhere"
+  },
+  {
+    "class": "300",
+    "description": "Social sciences"
+  },
+  {
+    "class": "301",
+    "description": "Sociology and anthropology"
+  },
+  {
+    "class": "302",
+    "description": "Social interaction"
+  },
+  {
+    "class": "303",
+    "description": "Social processes"
+  },
+  {
+    "class": "304",
+    "description": "Factors affecting social behavior"
+  },
+  {
+    "class": "305",
+    "description": "Groups of people"
+  },
+  {
+    "class": "306",
+    "description": "Culture and institutions"
+  },
+  {
+    "class": "307",
+    "description": "Communities"
+  },
+  {
+    "class": "308",
+    "description": "No longer used — formerly Polygraphy"
+  },
+  {
+    "class": "309",
+    "description": "No longer used — formerly History of sociology"
+  },
+  {
+    "class": "310",
+    "description": "Collections of general statistics"
+  },
+  {
+    "class": "311",
+    "description": "No longer used — formerly Theory and methods"
+  },
+  {
+    "class": "312",
+    "description": "No longer used — formerly Population"
+  },
+  {
+    "class": "313",
+    "description": "No longer used — formerly Special topics"
+  },
+  {
+    "class": "314",
+    "description": "General statistics of Europe"
+  },
+  {
+    "class": "315",
+    "description": "General statistics of Asia"
+  },
+  {
+    "class": "316",
+    "description": "General statistics of Africa"
+  },
+  {
+    "class": "317",
+    "description": "General statistics of North America"
+  },
+  {
+    "class": "318",
+    "description": "General statistics of South America"
+  },
+  {
+    "class": "319",
+    "description": "General statistics of Australasia, Pacific Ocean islands, Atlantic Ocean islands, Arctic islands, Antarctica"
+  },
+  {
+    "class": "320",
+    "description": "Political science (politics and government)"
+  },
+  {
+    "class": "321",
+    "description": "Systems of governments and states"
+  },
+  {
+    "class": "322",
+    "description": "Relation of state to organized groups and their members"
+  },
+  {
+    "class": "323",
+    "description": "Civil and political rights"
+  },
+  {
+    "class": "324",
+    "description": "Political process"
+  },
+  {
+    "class": "325",
+    "description": "International migration and colonization"
+  },
+  {
+    "class": "326",
+    "description": "Slavery and emancipation"
+  },
+  {
+    "class": "327",
+    "description": "International relations"
+  },
+  {
+    "class": "328",
+    "description": "The legislative process"
+  },
+  {
+    "class": "329",
+    "description": "No longer used— formerly Political parties"
+  },
+  {
+    "class": "330",
+    "description": "Economics"
+  },
+  {
+    "class": "331",
+    "description": "Labor economics"
+  },
+  {
+    "class": "332",
+    "description": "Financial economics"
+  },
+  {
+    "class": "333",
+    "description": "Economics of land and energy"
+  },
+  {
+    "class": "334",
+    "description": "Cooperatives"
+  },
+  {
+    "class": "335",
+    "description": "Socialism and related systems"
+  },
+  {
+    "class": "336",
+    "description": "Public finance"
+  },
+  {
+    "class": "337",
+    "description": "International economics"
+  },
+  {
+    "class": "338",
+    "description": "Production"
+  },
+  {
+    "class": "339",
+    "description": "Macroeconomics and related topics"
+  },
+  {
+    "class": "340",
+    "description": "Law"
+  },
+  {
+    "class": "341",
+    "description": "Law of nations"
+  },
+  {
+    "class": "342",
+    "description": "Constitutional and administrative law"
+  },
+  {
+    "class": "343",
+    "description": "Military, defense, public property, public finance, tax, commerce (trade), industrial law"
+  },
+  {
+    "class": "344",
+    "description": "Labor, social service, education, cultural law"
+  },
+  {
+    "class": "345",
+    "description": "Criminal law"
+  },
+  {
+    "class": "346",
+    "description": "Private law"
+  },
+  {
+    "class": "347",
+    "description": "Procedure and courts"
+  },
+  {
+    "class": "348",
+    "description": "Laws, regulations, cases"
+  },
+  {
+    "class": "349",
+    "description": "Law of specific jurisdictions, areas, socioeconomic regions, regional intergovernmental organizations"
+  },
+  {
+    "class": "350",
+    "description": "Public administration and military science"
+  },
+  {
+    "class": "351",
+    "description": "Public administration"
+  },
+  {
+    "class": "352",
+    "description": "General considerations of public administration"
+  },
+  {
+    "class": "353",
+    "description": "Specific fields of public administration"
+  },
+  {
+    "class": "354",
+    "description": "Public administration of economy and environment"
+  },
+  {
+    "class": "355",
+    "description": "Military science"
+  },
+  {
+    "class": "356",
+    "description": "Foot forces and warfare"
+  },
+  {
+    "class": "357",
+    "description": "Mounted forces and warfare"
+  },
+  {
+    "class": "358",
+    "description": "Air and other specialized forces and warfare; engineering and related services"
+  },
+  {
+    "class": "359",
+    "description": "Sea forces and warfare"
+  },
+  {
+    "class": "360",
+    "description": "Social problems and services; associations"
+  },
+  {
+    "class": "361",
+    "description": "Social problems and services"
+  },
+  {
+    "class": "362",
+    "description": "Social problems of and services to groups of people"
+  },
+  {
+    "class": "363",
+    "description": "Other social problems and services"
+  },
+  {
+    "class": "364",
+    "description": "Criminology"
+  },
+  {
+    "class": "365",
+    "description": "Penal and related institutions"
+  },
+  {
+    "class": "366",
+    "description": "Secret associations and societies"
+  },
+  {
+    "class": "367",
+    "description": "General clubs"
+  },
+  {
+    "class": "368",
+    "description": "Insurance"
+  },
+  {
+    "class": "369",
+    "description": "Associations"
+  },
+  {
+    "class": "370",
+    "description": "Education"
+  },
+  {
+    "class": "371",
+    "description": "Schools and their activities, special education"
+  },
+  {
+    "class": "372",
+    "description": "Primary education (elementary education)"
+  },
+  {
+    "class": "373",
+    "description": "Secondary education"
+  },
+  {
+    "class": "374",
+    "description": "Adult education"
+  },
+  {
+    "class": "375",
+    "description": "Curriculum"
+  },
+  {
+    "class": "376",
+    "description": "No longer used — formerly Education of women"
+  },
+  {
+    "class": "377",
+    "description": "No longer used — formerly Ethical education"
+  },
+  {
+    "class": "378",
+    "description": "Higher education (tertiary education)"
+  },
+  {
+    "class": "379",
+    "description": "Public policy issues in education"
+  },
+  {
+    "class": "380",
+    "description": "Commerce, communications, transportation"
+  },
+  {
+    "class": "381",
+    "description": "Commerce (trade)"
+  },
+  {
+    "class": "382",
+    "description": "International commerce (foreign trade)"
+  },
+  {
+    "class": "383",
+    "description": "Postal communication"
+  },
+  {
+    "class": "384",
+    "description": "Communications"
+  },
+  {
+    "class": "385",
+    "description": "Railroad transportation"
+  },
+  {
+    "class": "386",
+    "description": "Inland waterway and ferry transportation"
+  },
+  {
+    "class": "387",
+    "description": "Water, air, space transportation"
+  },
+  {
+    "class": "388",
+    "description": "Transportation"
+  },
+  {
+    "class": "389",
+    "description": "Metrology and standardization"
+  },
+  {
+    "class": "390",
+    "description": "Customs, etiquette, folklore"
+  },
+  {
+    "class": "391",
+    "description": "Costume and personal appearance"
+  },
+  {
+    "class": "392",
+    "description": "Customs of life cycle and domestic life"
+  },
+  {
+    "class": "393",
+    "description": "Death customs"
+  },
+  {
+    "class": "394",
+    "description": "General customs"
+  },
+  {
+    "class": "395",
+    "description": "Etiquette (manners)"
+  },
+  {
+    "class": "396",
+    "description": "No longer used — formerly Women's position and treatment"
+  },
+  {
+    "class": "397",
+    "description": "No longer used — formerly Outcast studies"
+  },
+  {
+    "class": "398",
+    "description": "Folklore"
+  },
+  {
+    "class": "399",
+    "description": "Customs of war and diplomacy"
+  },
+  {
+    "class": "400",
+    "description": "Language"
+  },
+  {
+    "class": "401",
+    "description": "Philosophy and theory, international languages"
+  },
+  {
+    "class": "402",
+    "description": "Miscellany"
+  },
+  {
+    "class": "403",
+    "description": "Dictionaries, encyclopedias, concordances"
+  },
+  {
+    "class": "404",
+    "description": "Special topics of language"
+  },
+  {
+    "class": "405",
+    "description": "Serial publications"
+  },
+  {
+    "class": "406",
+    "description": "Organizations and management"
+  },
+  {
+    "class": "407",
+    "description": "Education, research, related topics"
+  },
+  {
+    "class": "408",
+    "description": "Groups of people"
+  },
+  {
+    "class": "409",
+    "description": "Geographic treatment and biography"
+  },
+  {
+    "class": "410",
+    "description": "Linguistics"
+  },
+  {
+    "class": "411",
+    "description": "Writing systems of standard forms of languages"
+  },
+  {
+    "class": "412",
+    "description": "Etymology of standard forms of languages"
+  },
+  {
+    "class": "413",
+    "description": "Dictionaries of standard forms of languages"
+  },
+  {
+    "class": "414",
+    "description": "Phonology and phonetics of standard forms of languages"
+  },
+  {
+    "class": "415",
+    "description": "Grammar of standard forms of languages"
+  },
+  {
+    "class": "416",
+    "description": "No longer used — formerly Prosody"
+  },
+  {
+    "class": "417",
+    "description": "Dialectology and historical linguistics"
+  },
+  {
+    "class": "418",
+    "description": "Standard usage (Prescriptive linguistics)"
+  },
+  {
+    "class": "419",
+    "description": "Sign languages"
+  },
+  {
+    "class": "420",
+    "description": "English and Old English (Anglo-Saxon)"
+  },
+  {
+    "class": "421",
+    "description": "Writing system, phonology, phonetics of standard English"
+  },
+  {
+    "class": "422",
+    "description": "Etymology of standard English"
+  },
+  {
+    "class": "423",
+    "description": "Dictionaries of standard English"
+  },
+  {
+    "class": "424",
+    "description": "No longer used — formerly English thesauruses"
+  },
+  {
+    "class": "425",
+    "description": "Grammar of standard English"
+  },
+  {
+    "class": "426",
+    "description": "No longer used — formerly English prosodies"
+  },
+  {
+    "class": "427",
+    "description": "Historical and geographical variations, modern nongeographic variations of English"
+  },
+  {
+    "class": "428",
+    "description": "Standard English usage (Prescriptive linguistics)"
+  },
+  {
+    "class": "429",
+    "description": "Old English (Anglo-Saxon)"
+  },
+  {
+    "class": "430",
+    "description": "German and related languages"
+  },
+  {
+    "class": "431",
+    "description": "Writing systems, phonology, phonetics of standard German"
+  },
+  {
+    "class": "432",
+    "description": "Etymology of standard German"
+  },
+  {
+    "class": "433",
+    "description": "Dictionaries of standard German"
+  },
+  {
+    "class": "435",
+    "description": "Grammar of standard German"
+  },
+  {
+    "class": "437",
+    "description": "Historical and geographic variations, modern nongeographic variations of German"
+  },
+  {
+    "class": "438",
+    "description": "Standard German usage (Prescriptive linguistics)"
+  },
+  {
+    "class": "439",
+    "description": "Other Germanic languages"
+  },
+  {
+    "class": "440",
+    "description": "French and related Romance languages"
+  },
+  {
+    "class": "441",
+    "description": "Writing systems, phonology, phonetics of standard French"
+  },
+  {
+    "class": "442",
+    "description": "Etymology of standard French"
+  },
+  {
+    "class": "443",
+    "description": "Dictionaries of standard French"
+  },
+  {
+    "class": "445",
+    "description": "Grammar of standard French"
+  },
+  {
+    "class": "447",
+    "description": "Historical and geographic variations, modern nongeographic variations of French"
+  },
+  {
+    "class": "448",
+    "description": "Standard French usage (Prescriptive linguistics)"
+  },
+  {
+    "class": "449",
+    "description": "Occitan Catalan, Franco-Provençal"
+  },
+  {
+    "class": "450",
+    "description": "Italian, Dalmatian, Romanian, Rhaetian, Sardinian, Corsican"
+  },
+  {
+    "class": "451",
+    "description": "Writing systems, phonology, phonetics of standard Italian"
+  },
+  {
+    "class": "452",
+    "description": "Etymology of standard Italian"
+  },
+  {
+    "class": "453",
+    "description": "Dictionaries of standard Italian"
+  },
+  {
+    "class": "455",
+    "description": "Grammar of standard Italian"
+  },
+  {
+    "class": "457",
+    "description": "Historical and geographic variations, modern nongeographic variations of Italian"
+  },
+  {
+    "class": "458",
+    "description": "Standard Italian usage (Prescriptive linguistics)"
+  },
+  {
+    "class": "459",
+    "description": "Romanian, Rhaetian, Sardinian, Corsican"
+  },
+  {
+    "class": "460",
+    "description": "Spanish, Portuguese, Galician"
+  },
+  {
+    "class": "461",
+    "description": "Writing systems, phonology, phonetics of standard Spanish"
+  },
+  {
+    "class": "462",
+    "description": "Etymology of standard Spanish"
+  },
+  {
+    "class": "463",
+    "description": "Dictionaries of standard Spanish"
+  },
+  {
+    "class": "465",
+    "description": "Grammar of standard Spanish"
+  },
+  {
+    "class": "467",
+    "description": "Historical and geographic variations, modern nongeographic variations of Spanish"
+  },
+  {
+    "class": "468",
+    "description": "Standard Spanish usage (Prescriptive linguistics)"
+  },
+  {
+    "class": "469",
+    "description": "Portuguese"
+  },
+  {
+    "class": "470",
+    "description": "Latin and related Italic languages"
+  },
+  {
+    "class": "471",
+    "description": "Writing systems, phonology, phonetics of classical Latin"
+  },
+  {
+    "class": "472",
+    "description": "Etymology of classical Latin"
+  },
+  {
+    "class": "473",
+    "description": "Dictionaries of classical Latin"
+  },
+  {
+    "class": "475",
+    "description": "Grammar of classical Latin"
+  },
+  {
+    "class": "477",
+    "description": "Old, postclassical, vulgar Latin"
+  },
+  {
+    "class": "478",
+    "description": "Classical Latin usage (Prescriptive linguistics)"
+  },
+  {
+    "class": "479",
+    "description": "Other Italic languages"
+  },
+  {
+    "class": "480",
+    "description": "Classical Greek and related Hellenic languages"
+  },
+  {
+    "class": "481",
+    "description": "Writing systems, phonology, phonetics of classical Greek"
+  },
+  {
+    "class": "482",
+    "description": "Etymology of classical Greek"
+  },
+  {
+    "class": "483",
+    "description": "Dictionaries of classical Greek"
+  },
+  {
+    "class": "485",
+    "description": "Grammar of classical Greek"
+  },
+  {
+    "class": "487",
+    "description": "Preclassical and postclassical Greek"
+  },
+  {
+    "class": "488",
+    "description": "Classical Greek usage (Prescriptive linguistics)"
+  },
+  {
+    "class": "489",
+    "description": "Other Hellenic languages"
+  },
+  {
+    "class": "490",
+    "description": "Other languages"
+  },
+  {
+    "class": "491",
+    "description": "East Indo-European and Celtic languages"
+  },
+  {
+    "class": "492",
+    "description": "Afro-Asiatic languages"
+  },
+  {
+    "class": "493",
+    "description": "Non-Semitic Afro-Asiatic languages"
+  },
+  {
+    "class": "494",
+    "description": "Altaic, Uralic, Hyperborean, Dravidian languages, miscellaneous languages of South Asia"
+  },
+  {
+    "class": "495",
+    "description": "Languages of East Asia and Southeast Asia"
+  },
+  {
+    "class": "496",
+    "description": "African languages"
+  },
+  {
+    "class": "497",
+    "description": "North American native languages"
+  },
+  {
+    "class": "498",
+    "description": "South American native languages"
+  },
+  {
+    "class": "499",
+    "description": "Non-Austronesian languages of Oceania, Austronesian languages, miscellaneous languages"
+  },
+  {
+    "class": "500",
+    "description": "Natural sciences and mathematics"
+  },
+  {
+    "class": "501",
+    "description": "Philosophy and theory"
+  },
+  {
+    "class": "502",
+    "description": "Miscellany"
+  },
+  {
+    "class": "503",
+    "description": "Dictionaries, encyclopedias, concordances"
+  },
+  {
+    "class": "505",
+    "description": "Serial publications"
+  },
+  {
+    "class": "506",
+    "description": "Organizations and management"
+  },
+  {
+    "class": "507",
+    "description": "Education, research, related topics"
+  },
+  {
+    "class": "508",
+    "description": "Natural history"
+  },
+  {
+    "class": "509",
+    "description": "History, geographic treatment, biography"
+  },
+  {
+    "class": "510",
+    "description": "Mathematics"
+  },
+  {
+    "class": "511",
+    "description": "General principles of mathematics"
+  },
+  {
+    "class": "512",
+    "description": "Algebra"
+  },
+  {
+    "class": "513",
+    "description": "Arithmetic"
+  },
+  {
+    "class": "514",
+    "description": "Topology"
+  },
+  {
+    "class": "515",
+    "description": "Analysis"
+  },
+  {
+    "class": "516",
+    "description": "Geometry"
+  },
+  {
+    "class": "518",
+    "description": "Numerical analysis"
+  },
+  {
+    "class": "519",
+    "description": "Probabilities and applied mathematics"
+  },
+  {
+    "class": "520",
+    "description": "Astronomy and allied sciences"
+  },
+  {
+    "class": "521",
+    "description": "Celestial mechanics"
+  },
+  {
+    "class": "522",
+    "description": "Techniques, procedures, apparatus, equipment, materials"
+  },
+  {
+    "class": "523",
+    "description": "Specific celestial bodies and phenomena"
+  },
+  {
+    "class": "525",
+    "description": "Earth (Astronomical geography)"
+  },
+  {
+    "class": "526",
+    "description": "Mathematical geography"
+  },
+  {
+    "class": "527",
+    "description": "Celestial navigation"
+  },
+  {
+    "class": "528",
+    "description": "Ephemerides"
+  },
+  {
+    "class": "529",
+    "description": "Chronology"
+  },
+  {
+    "class": "530",
+    "description": "Physics"
+  },
+  {
+    "class": "531",
+    "description": "Classical mechanics"
+  },
+  {
+    "class": "532",
+    "description": "Fluid mechanics"
+  },
+  {
+    "class": "533",
+    "description": "Pneumatics (Gas mechanics)"
+  },
+  {
+    "class": "534",
+    "description": "Sound and related vibrations"
+  },
+  {
+    "class": "535",
+    "description": "Light and related radiation"
+  },
+  {
+    "class": "536",
+    "description": "Heat"
+  },
+  {
+    "class": "537",
+    "description": "Electricity and electronics"
+  },
+  {
+    "class": "538",
+    "description": "Magnetism"
+  },
+  {
+    "class": "539",
+    "description": "Modern physics"
+  },
+  {
+    "class": "540",
+    "description": "Chemistry and allied sciences"
+  },
+  {
+    "class": "541",
+    "description": "Physical chemistry"
+  },
+  {
+    "class": "542",
+    "description": "Techniques, procedures, apparatus, equipment, materials"
+  },
+  {
+    "class": "543",
+    "description": "Analytical chemistry"
+  },
+  {
+    "class": "544",
+    "description": "No longer used — formerly Qualitative analysis"
+  },
+  {
+    "class": "545",
+    "description": "No longer used — formerly Quantitative analysis"
+  },
+  {
+    "class": "546",
+    "description": "Inorganic chemistry"
+  },
+  {
+    "class": "547",
+    "description": "Organic chemistry"
+  },
+  {
+    "class": "548",
+    "description": "Crystallography"
+  },
+  {
+    "class": "549",
+    "description": "Mineralogy"
+  },
+  {
+    "class": "550",
+    "description": "Earth sciences"
+  },
+  {
+    "class": "551",
+    "description": "Geology, hydrology, meteorology"
+  },
+  {
+    "class": "552",
+    "description": "Petrology"
+  },
+  {
+    "class": "553",
+    "description": "Economic geology"
+  },
+  {
+    "class": "554",
+    "description": "Earth sciences of Europe"
+  },
+  {
+    "class": "555",
+    "description": "Earth sciences of Asia"
+  },
+  {
+    "class": "556",
+    "description": "Earth sciences of Africa"
+  },
+  {
+    "class": "557",
+    "description": "Earth sciences of North America"
+  },
+  {
+    "class": "558",
+    "description": "Earth sciences of South America"
+  },
+  {
+    "class": "559",
+    "description": "Earth sciences of Australasia, Pacific Ocean islands, Atlantic Ocean islands, Arctic islands, Antarctica, extraterrestrial worlds"
+  },
+  {
+    "class": "560",
+    "description": "Paleontology"
+  },
+  {
+    "class": "561",
+    "description": "Paleobotany, fossil microorganisms"
+  },
+  {
+    "class": "562",
+    "description": "Fossil invertebrates"
+  },
+  {
+    "class": "563",
+    "description": "Miscellaneous fossil marine and seashore invertebrates"
+  },
+  {
+    "class": "564",
+    "description": "Fossil Mollusca and Molluscoidea"
+  },
+  {
+    "class": "565",
+    "description": "Fossil Arthropoda"
+  },
+  {
+    "class": "566",
+    "description": "Fossil Chordata"
+  },
+  {
+    "class": "567",
+    "description": "Fossil cold-blooded vertebrates"
+  },
+  {
+    "class": "568",
+    "description": "Fossil Aves (birds)"
+  },
+  {
+    "class": "569",
+    "description": "Fossil Mammalia"
+  },
+  {
+    "class": "570",
+    "description": "Biology"
+  },
+  {
+    "class": "571",
+    "description": "Physiology and related subjects"
+  },
+  {
+    "class": "572",
+    "description": "Biochemistry"
+  },
+  {
+    "class": "573",
+    "description": "Specific physiological systems in animals, regional histology and physiology in animals"
+  },
+  {
+    "class": "575",
+    "description": "Specific parts of and physiological systems in plants"
+  },
+  {
+    "class": "576",
+    "description": "Genetics and evolution"
+  },
+  {
+    "class": "577",
+    "description": "Ecology"
+  },
+  {
+    "class": "578",
+    "description": "Natural history of organisms and related subjects"
+  },
+  {
+    "class": "579",
+    "description": "Natural history of microorganisms, fungi, algae"
+  },
+  {
+    "class": "580",
+    "description": "Plants"
+  },
+  {
+    "class": "581",
+    "description": "Specific topics in natural history of plants"
+  },
+  {
+    "class": "582",
+    "description": "Plants noted for specific vegetative characteristics and flowers"
+  },
+  {
+    "class": "583",
+    "description": "Magnoliopsida (Dicotyledones)"
+  },
+  {
+    "class": "584",
+    "description": "Liliopsida (Monocotyledones)"
+  },
+  {
+    "class": "585",
+    "description": "Pinophyta (Gymnosperms)"
+  },
+  {
+    "class": "586",
+    "description": "Cryptogamia (seedless plants)"
+  },
+  {
+    "class": "587",
+    "description": "Pteridophyta"
+  },
+  {
+    "class": "588",
+    "description": "Bryophyta"
+  },
+  {
+    "class": "589",
+    "description": "No longer used—formerly Forestry"
+  },
+  {
+    "class": "590",
+    "description": "Animals"
+  },
+  {
+    "class": "591",
+    "description": "Specific topics in natural history of animals"
+  },
+  {
+    "class": "592",
+    "description": "Invertebrates"
+  },
+  {
+    "class": "593",
+    "description": "Miscellaneous marine and seashore invertebrates"
+  },
+  {
+    "class": "594",
+    "description": "Mollusca and Molluscoidea"
+  },
+  {
+    "class": "595",
+    "description": "Arthropoda"
+  },
+  {
+    "class": "596",
+    "description": "Chordata"
+  },
+  {
+    "class": "597",
+    "description": "Cold-blooded vertebrates"
+  },
+  {
+    "class": "598",
+    "description": "Aves (birds)"
+  },
+  {
+    "class": "599",
+    "description": "Mammalia (mammals)"
+  },
+  {
+    "class": "600",
+    "description": "Technology (applied sciences)"
+  },
+  {
+    "class": "601",
+    "description": "Philosophy and theory"
+  },
+  {
+    "class": "602",
+    "description": "Miscellany"
+  },
+  {
+    "class": "603",
+    "description": "Dictionaries, encyclopedias, concordances"
+  },
+  {
+    "class": "604",
+    "description": "Technical drawing, hazardous materials technology; groups of people"
+  },
+  {
+    "class": "605",
+    "description": "Serial publications"
+  },
+  {
+    "class": "606",
+    "description": "Organizations"
+  },
+  {
+    "class": "607",
+    "description": "Education, research, related topics"
+  },
+  {
+    "class": "608",
+    "description": "Patents"
+  },
+  {
+    "class": "609",
+    "description": "History, geographic treatment, biography"
+  },
+  {
+    "class": "610",
+    "description": "Medicine and health"
+  },
+  {
+    "class": "611",
+    "description": "Human anatomy, cytology, histology"
+  },
+  {
+    "class": "612",
+    "description": "Human physiology"
+  },
+  {
+    "class": "613",
+    "description": "Personal health and safety"
+  },
+  {
+    "class": "614",
+    "description": "Forensic medicine; incidence of injuries, wounds, disease; public preventive medicine"
+  },
+  {
+    "class": "615",
+    "description": "Pharmacology and therapeutics"
+  },
+  {
+    "class": "616",
+    "description": "Diseases"
+  },
+  {
+    "class": "617",
+    "description": "Surgery, regional medicine, dentistry, ophthalmology, otology, audiology"
+  },
+  {
+    "class": "618",
+    "description": "Gynecology, obstetrics, pediatrics, geriatrics"
+  },
+  {
+    "class": "619",
+    "description": "No longer used—formerly Experimental medicine"
+  },
+  {
+    "class": "620",
+    "description": "Engineering and applied operations"
+  },
+  {
+    "class": "621",
+    "description": "Applied physics"
+  },
+  {
+    "class": "622",
+    "description": "Mining and related operations"
+  },
+  {
+    "class": "623",
+    "description": "Military and nautical engineering"
+  },
+  {
+    "class": "624",
+    "description": "Civil engineering"
+  },
+  {
+    "class": "625",
+    "description": "Engineering of railroads, roads"
+  },
+  {
+    "class": "627",
+    "description": "Hydraulic engineering"
+  },
+  {
+    "class": "628",
+    "description": "Sanitary engineering"
+  },
+  {
+    "class": "629",
+    "description": "Other branches of engineering"
+  },
+  {
+    "class": "630",
+    "description": "Agriculture and related technologies"
+  },
+  {
+    "class": "631",
+    "description": "Specific techniques; apparatus, equipment, materials"
+  },
+  {
+    "class": "632",
+    "description": "Plant injuries, diseases, pests"
+  },
+  {
+    "class": "633",
+    "description": "Field and plantation crops"
+  },
+  {
+    "class": "634",
+    "description": "Orchards, fruits, forestry"
+  },
+  {
+    "class": "635",
+    "description": "Garden crops (horticulture)"
+  },
+  {
+    "class": "636",
+    "description": "Animal husbandry"
+  },
+  {
+    "class": "637",
+    "description": "Processing dairy and related products"
+  },
+  {
+    "class": "638",
+    "description": "Insect culture"
+  },
+  {
+    "class": "639",
+    "description": "Hunting, fishing, conservation, related technologies"
+  },
+  {
+    "class": "640",
+    "description": "Home and family management"
+  },
+  {
+    "class": "641",
+    "description": "Food and drink"
+  },
+  {
+    "class": "642",
+    "description": "Meals and table service"
+  },
+  {
+    "class": "643",
+    "description": "Housing and household equipment"
+  },
+  {
+    "class": "644",
+    "description": "Household utilities"
+  },
+  {
+    "class": "645",
+    "description": "Household furnishings"
+  },
+  {
+    "class": "646",
+    "description": "Sewing, clothing, management of personal and family life"
+  },
+  {
+    "class": "647",
+    "description": "Management of public households (institutional housekeeping)"
+  },
+  {
+    "class": "648",
+    "description": "Housekeeping"
+  },
+  {
+    "class": "649",
+    "description": "Child rearing; home care of people with disabilities and illnesses"
+  },
+  {
+    "class": "650",
+    "description": "Management and auxiliary services"
+  },
+  {
+    "class": "651",
+    "description": "Office services"
+  },
+  {
+    "class": "652",
+    "description": "Processes of written communication"
+  },
+  {
+    "class": "653",
+    "description": "Shorthand"
+  },
+  {
+    "class": "657",
+    "description": "Accounting"
+  },
+  {
+    "class": "658",
+    "description": "General management"
+  },
+  {
+    "class": "659",
+    "description": "Advertising and public relations"
+  },
+  {
+    "class": "660",
+    "description": "Chemical engineering and related technologies"
+  },
+  {
+    "class": "661",
+    "description": "Technology of industrial chemicals"
+  },
+  {
+    "class": "662",
+    "description": "Technology of explosives, fuels, related products"
+  },
+  {
+    "class": "663",
+    "description": "Beverage technology"
+  },
+  {
+    "class": "664",
+    "description": "Food technology"
+  },
+  {
+    "class": "665",
+    "description": "Technology of industrial oils, fats, waxes, gases"
+  },
+  {
+    "class": "666",
+    "description": "Ceramic and allied technologies"
+  },
+  {
+    "class": "667",
+    "description": "Cleaning, color, coating, related technologies"
+  },
+  {
+    "class": "668",
+    "description": "Technology of other organic products"
+  },
+  {
+    "class": "669",
+    "description": "Metallurgy"
+  },
+  {
+    "class": "670",
+    "description": "Manufacturing"
+  },
+  {
+    "class": "671",
+    "description": "Metalworking processes and primary metal products"
+  },
+  {
+    "class": "672",
+    "description": "Iron, steel, other iron alloys"
+  },
+  {
+    "class": "673",
+    "description": "Nonferrous metals"
+  },
+  {
+    "class": "674",
+    "description": "Lumber processing, wood products, cork"
+  },
+  {
+    "class": "675",
+    "description": "Leather processing and fur processing"
+  },
+  {
+    "class": "676",
+    "description": "Pulp and paper technology"
+  },
+  {
+    "class": "677",
+    "description": "Textiles"
+  },
+  {
+    "class": "678",
+    "description": "Elastomers and elastomer products"
+  },
+  {
+    "class": "679",
+    "description": "Other products of specific kinds of materials"
+  },
+  {
+    "class": "680",
+    "description": "Manufacture of products for specific uses"
+  },
+  {
+    "class": "681",
+    "description": "Precision instruments and other devices"
+  },
+  {
+    "class": "682",
+    "description": "Small forge work (blacksmithing)"
+  },
+  {
+    "class": "683",
+    "description": "Hardware and household appliances"
+  },
+  {
+    "class": "684",
+    "description": "Furnishings and home workshops"
+  },
+  {
+    "class": "685",
+    "description": "Leather and fur goods, and related products"
+  },
+  {
+    "class": "686",
+    "description": "Printing and related activities"
+  },
+  {
+    "class": "687",
+    "description": "Clothing and accessories"
+  },
+  {
+    "class": "688",
+    "description": "Other final products, and packaging technology"
+  },
+  {
+    "class": "690",
+    "description": "Construction of buildings"
+  },
+  {
+    "class": "691",
+    "description": "Building materials"
+  },
+  {
+    "class": "692",
+    "description": "Auxiliary construction practices"
+  },
+  {
+    "class": "693",
+    "description": "Construction in specific types of materials and for specific purposes"
+  },
+  {
+    "class": "694",
+    "description": "Wood construction"
+  },
+  {
+    "class": "695",
+    "description": "Roof covering"
+  },
+  {
+    "class": "696",
+    "description": "Utilities"
+  },
+  {
+    "class": "697",
+    "description": "Heating, ventilating, air-conditioning engineering"
+  },
+  {
+    "class": "698",
+    "description": "Detail finishing"
+  },
+  {
+    "class": "700",
+    "description": "The arts"
+  },
+  {
+    "class": "701",
+    "description": "Philosophy and theory of fine arts and decorative arts"
+  },
+  {
+    "class": "702",
+    "description": "Miscellany of fine and decorative arts"
+  },
+  {
+    "class": "703",
+    "description": "Dictionaries, encyclopedias, concordances of fine and decorative arts"
+  },
+  {
+    "class": "704",
+    "description": "Special topics in fine and decorative arts"
+  },
+  {
+    "class": "705",
+    "description": "Serial publications of fine and decorative arts"
+  },
+  {
+    "class": "706",
+    "description": "Organizations and management of fine and decorative arts"
+  },
+  {
+    "class": "707",
+    "description": "Education, research, related topics of fine and decorative arts"
+  },
+  {
+    "class": "708",
+    "description": "Galleries, museums, private collections of fine and decorative arts"
+  },
+  {
+    "class": "709",
+    "description": "History, geographic treatment, biography"
+  },
+  {
+    "class": "710",
+    "description": "Area planning and landscape architecture"
+  },
+  {
+    "class": "711",
+    "description": "Area planning (civic art)"
+  },
+  {
+    "class": "712",
+    "description": "Landscape architecture (Landscape design)"
+  },
+  {
+    "class": "713",
+    "description": "Landscape architecture of trafficways"
+  },
+  {
+    "class": "714",
+    "description": "Water features in landscape architecture"
+  },
+  {
+    "class": "715",
+    "description": "Woody plants in landscape architecture"
+  },
+  {
+    "class": "716",
+    "description": "Herbaceous plants in landscape architecture"
+  },
+  {
+    "class": "717",
+    "description": "Structures in landscape architecture"
+  },
+  {
+    "class": "718",
+    "description": "Landscape design of cemeteries"
+  },
+  {
+    "class": "719",
+    "description": "Natural landscapes"
+  },
+  {
+    "class": "720",
+    "description": "Architecture"
+  },
+  {
+    "class": "721",
+    "description": "Architectural materials and structural elements"
+  },
+  {
+    "class": "722",
+    "description": "Architecture from earliest times to c. 300"
+  },
+  {
+    "class": "723",
+    "description": "Architecture from c. 300 to 1399"
+  },
+  {
+    "class": "724",
+    "description": "Architecture from 1400"
+  },
+  {
+    "class": "725",
+    "description": "Public structures"
+  },
+  {
+    "class": "726",
+    "description": "Buildings for religious and related purposes"
+  },
+  {
+    "class": "727",
+    "description": "Buildings for educational and research purposes"
+  },
+  {
+    "class": "728",
+    "description": "Residential and related buildings"
+  },
+  {
+    "class": "729",
+    "description": "Design and decoration of structures and accessories"
+  },
+  {
+    "class": "730",
+    "description": "Sculpture and related arts"
+  },
+  {
+    "class": "731",
+    "description": "Processes, forms, subjects of sculpture"
+  },
+  {
+    "class": "732",
+    "description": "Sculpture from earliest times to c. 500, sculpture of non-literate peoples"
+  },
+  {
+    "class": "733",
+    "description": "Greek, Etruscan, Roman sculpture"
+  },
+  {
+    "class": "734",
+    "description": "Sculpture from ca 500 to 1399"
+  },
+  {
+    "class": "735",
+    "description": "Sculpture from 1400"
+  },
+  {
+    "class": "736",
+    "description": "Carving and carvings"
+  },
+  {
+    "class": "737",
+    "description": "Numismatics and sigillography"
+  },
+  {
+    "class": "738",
+    "description": "Ceramic arts"
+  },
+  {
+    "class": "739",
+    "description": "Art metalwork"
+  },
+  {
+    "class": "740",
+    "description": "Graphic arts"
+  },
+  {
+    "class": "741",
+    "description": "Drawing and drawings"
+  },
+  {
+    "class": "742",
+    "description": "Perspective in drawing"
+  },
+  {
+    "class": "743",
+    "description": "Drawing and drawings by subject"
+  },
+  {
+    "class": "744",
+    "description": "Communication design and visual design (proposed[5])"
+  },
+  {
+    "class": "745",
+    "description": "Decorative arts"
+  },
+  {
+    "class": "746",
+    "description": "Textile arts"
+  },
+  {
+    "class": "747",
+    "description": "Interior decoration"
+  },
+  {
+    "class": "748",
+    "description": "Glass"
+  },
+  {
+    "class": "749",
+    "description": "Furniture and accessories"
+  },
+  {
+    "class": "750",
+    "description": "Painting and paintings"
+  },
+  {
+    "class": "751",
+    "description": "Techniques, procedures, apparatus, equipment, materials, forms"
+  },
+  {
+    "class": "752",
+    "description": "Color"
+  },
+  {
+    "class": "753",
+    "description": "Symbolism, allegory, mythology, legend"
+  },
+  {
+    "class": "754",
+    "description": "Genre paintings"
+  },
+  {
+    "class": "755",
+    "description": "Religion"
+  },
+  {
+    "class": "757",
+    "description": "Human figures"
+  },
+  {
+    "class": "758",
+    "description": "Nature, architectural subjects and cityscapes, other specific subjects"
+  },
+  {
+    "class": "759",
+    "description": "History, geographic treatment, biography"
+  },
+  {
+    "class": "760",
+    "description": "Printmaking and prints"
+  },
+  {
+    "class": "761",
+    "description": "Relief processes (block printing)"
+  },
+  {
+    "class": "763",
+    "description": "Lithographic processes (planographic processes)"
+  },
+  {
+    "class": "764",
+    "description": "Chromolithography and serigraphy"
+  },
+  {
+    "class": "765",
+    "description": "Metal engraving"
+  },
+  {
+    "class": "766",
+    "description": "Mezzotinting, aquatinting, and related processes"
+  },
+  {
+    "class": "767",
+    "description": "Etching and drypoint"
+  },
+  {
+    "class": "769",
+    "description": "Prints"
+  },
+  {
+    "class": "770",
+    "description": "Photography, computer art, cinematography, videography"
+  },
+  {
+    "class": "771",
+    "description": "Techniques, procedures, apparatus, equipment, materials"
+  },
+  {
+    "class": "772",
+    "description": "Metallic salt processes"
+  },
+  {
+    "class": "773",
+    "description": "Pigment processes of printing"
+  },
+  {
+    "class": "774",
+    "description": "No longer used—formerly Holography"
+  },
+  {
+    "class": "775",
+    "description": "No longer used—formerly Digital photography"
+  },
+  {
+    "class": "776",
+    "description": "Computer art (digital art)"
+  },
+  {
+    "class": "777",
+    "description": "Cinematography and videography"
+  },
+  {
+    "class": "778",
+    "description": "Specific fields and special kinds of photography"
+  },
+  {
+    "class": "779",
+    "description": "Photographic images"
+  },
+  {
+    "class": "780",
+    "description": "Music"
+  },
+  {
+    "class": "781",
+    "description": "General principles and musical forms"
+  },
+  {
+    "class": "782",
+    "description": "Vocal music"
+  },
+  {
+    "class": "783",
+    "description": "Music for single voices"
+  },
+  {
+    "class": "784",
+    "description": "Instruments and Instrumental ensembles and their music"
+  },
+  {
+    "class": "785",
+    "description": "Ensembles with only one instrument per part"
+  },
+  {
+    "class": "786",
+    "description": "Keyboard, mechanical, electrophonic, percussion instruments"
+  },
+  {
+    "class": "787",
+    "description": "Stringed instruments (chordophones)"
+  },
+  {
+    "class": "788",
+    "description": "Wind instruments (aerophones)"
+  },
+  {
+    "class": "790",
+    "description": "Recreational arts and performing arts"
+  },
+  {
+    "class": "791",
+    "description": "Public performances"
+  },
+  {
+    "class": "792",
+    "description": "Stage presentations"
+  },
+  {
+    "class": "793",
+    "description": "Indoor games and amusements"
+  },
+  {
+    "class": "794",
+    "description": "Indoor games of skill"
+  },
+  {
+    "class": "795",
+    "description": "Games of chance"
+  },
+  {
+    "class": "796",
+    "description": "Athletic and outdoor sports and games"
+  },
+  {
+    "class": "797",
+    "description": "Aquatic sports and air sports"
+  },
+  {
+    "class": "798",
+    "description": "Equestrian sports and animal racing"
+  },
+  {
+    "class": "799",
+    "description": "Fishing, hunting, shooting"
+  },
+  {
+    "class": "800",
+    "description": "Literature (Belles-lettres) and rhetoric"
+  },
+  {
+    "class": "801",
+    "description": "Philosophy and theory"
+  },
+  {
+    "class": "802",
+    "description": "Miscellany"
+  },
+  {
+    "class": "803",
+    "description": "Dictionaries, encyclopedias, concordances"
+  },
+  {
+    "class": "805",
+    "description": "Serial publications"
+  },
+  {
+    "class": "806",
+    "description": "Organizations and management"
+  },
+  {
+    "class": "807",
+    "description": "Education, research, related topics"
+  },
+  {
+    "class": "808",
+    "description": "Rhetoric and collections of literary texts from more than two literatures"
+  },
+  {
+    "class": "809",
+    "description": "History, description, critical appraisal of more than two literatures"
+  },
+  {
+    "class": "810",
+    "description": "American literature in English"
+  },
+  {
+    "class": "811",
+    "description": "American poetry in English"
+  },
+  {
+    "class": "812",
+    "description": "American drama in English"
+  },
+  {
+    "class": "813",
+    "description": "American fiction in English"
+  },
+  {
+    "class": "814",
+    "description": "American essays in English"
+  },
+  {
+    "class": "815",
+    "description": "American speeches in English"
+  },
+  {
+    "class": "816",
+    "description": "American letters in English"
+  },
+  {
+    "class": "817",
+    "description": "American humor and satire in English"
+  },
+  {
+    "class": "818",
+    "description": "American miscellaneous writings in English"
+  },
+  {
+    "class": "819",
+    "description": "No longer used—formerly Puzzle activities"
+  },
+  {
+    "class": "820",
+    "description": "English and Old English (Anglo-Saxon) literatures"
+  },
+  {
+    "class": "821",
+    "description": "English poetry"
+  },
+  {
+    "class": "822",
+    "description": "English drama"
+  },
+  {
+    "class": "823",
+    "description": "English fiction"
+  },
+  {
+    "class": "824",
+    "description": "English essays"
+  },
+  {
+    "class": "825",
+    "description": "English speeches"
+  },
+  {
+    "class": "826",
+    "description": "English letters"
+  },
+  {
+    "class": "827",
+    "description": "English humor and satire"
+  },
+  {
+    "class": "828",
+    "description": "English miscellaneous writings"
+  },
+  {
+    "class": "829",
+    "description": "Old English (Anglo-Saxon) literature"
+  },
+  {
+    "class": "830",
+    "description": "German literature and literatures of related languages"
+  },
+  {
+    "class": "831",
+    "description": "German poetry"
+  },
+  {
+    "class": "832",
+    "description": "German drama"
+  },
+  {
+    "class": "833",
+    "description": "German fiction"
+  },
+  {
+    "class": "834",
+    "description": "German essays"
+  },
+  {
+    "class": "835",
+    "description": "German speeches"
+  },
+  {
+    "class": "836",
+    "description": "German letters"
+  },
+  {
+    "class": "837",
+    "description": "German humor and satire"
+  },
+  {
+    "class": "838",
+    "description": "German miscellaneous writings"
+  },
+  {
+    "class": "839",
+    "description": "Other Germanic literatures"
+  },
+  {
+    "class": "840",
+    "description": "French literature and literatures of related Romance languages"
+  },
+  {
+    "class": "841",
+    "description": "French poetry"
+  },
+  {
+    "class": "842",
+    "description": "French drama"
+  },
+  {
+    "class": "843",
+    "description": "French fiction"
+  },
+  {
+    "class": "844",
+    "description": "French essays"
+  },
+  {
+    "class": "845",
+    "description": "French speeches"
+  },
+  {
+    "class": "846",
+    "description": "French letters"
+  },
+  {
+    "class": "847",
+    "description": "French humor and satire"
+  },
+  {
+    "class": "848",
+    "description": "French miscellaneous writings"
+  },
+  {
+    "class": "849",
+    "description": "Occitan, Catalan, Franco-Provençal literatures"
+  },
+  {
+    "class": "850",
+    "description": "Literatures of Italian, Dalmatian, Romanian, Rhaetian, Sardinian, Corsican languages"
+  },
+  {
+    "class": "851",
+    "description": "Italian poetry"
+  },
+  {
+    "class": "852",
+    "description": "Italian drama"
+  },
+  {
+    "class": "853",
+    "description": "Italian fiction"
+  },
+  {
+    "class": "854",
+    "description": "Italian essays"
+  },
+  {
+    "class": "855",
+    "description": "Italian speeches"
+  },
+  {
+    "class": "856",
+    "description": "Italian letters"
+  },
+  {
+    "class": "857",
+    "description": "Italian humor and satire"
+  },
+  {
+    "class": "858",
+    "description": "Italian miscellaneous writings"
+  },
+  {
+    "class": "859",
+    "description": "Literatures of Romanian, Rhaetian, Sardinian, Corsican languages"
+  },
+  {
+    "class": "860",
+    "description": "Literatures of Spanish, Portuguese, Galician languages"
+  },
+  {
+    "class": "861",
+    "description": "Spanish poetry"
+  },
+  {
+    "class": "862",
+    "description": "Spanish drama"
+  },
+  {
+    "class": "863",
+    "description": "Spanish fiction"
+  },
+  {
+    "class": "864",
+    "description": "Spanish essays"
+  },
+  {
+    "class": "865",
+    "description": "Spanish speeches"
+  },
+  {
+    "class": "866",
+    "description": "Spanish letters"
+  },
+  {
+    "class": "867",
+    "description": "Spanish humor and satire"
+  },
+  {
+    "class": "868",
+    "description": "Spanish miscellaneous writings"
+  },
+  {
+    "class": "869",
+    "description": "Literatures of Portuguese and Galician languages"
+  },
+  {
+    "class": "870",
+    "description": "Latin literature and literatures of related Italic languages"
+  },
+  {
+    "class": "871",
+    "description": "Latin poetry"
+  },
+  {
+    "class": "872",
+    "description": "Latin dramatic poetry and drama"
+  },
+  {
+    "class": "873",
+    "description": "Latin epic poetry and fiction"
+  },
+  {
+    "class": "874",
+    "description": "Latin lyric poetry"
+  },
+  {
+    "class": "875",
+    "description": "Latin speeches"
+  },
+  {
+    "class": "876",
+    "description": "Latin letters"
+  },
+  {
+    "class": "877",
+    "description": "Latin humor and satire"
+  },
+  {
+    "class": "878",
+    "description": "Latin miscellaneous writings"
+  },
+  {
+    "class": "879",
+    "description": "Literatures of other Italic languages"
+  },
+  {
+    "class": "880",
+    "description": "Classical Greek literature and literatures of related Hellenic languages"
+  },
+  {
+    "class": "881",
+    "description": "Classical Greek poetry"
+  },
+  {
+    "class": "882",
+    "description": "Classical Greek drama"
+  },
+  {
+    "class": "883",
+    "description": "Classical Greek epic poetry and fiction"
+  },
+  {
+    "class": "884",
+    "description": "Classical Greek lyric poetry"
+  },
+  {
+    "class": "885",
+    "description": "Classical Greek speeches"
+  },
+  {
+    "class": "886",
+    "description": "Classical Greek letters"
+  },
+  {
+    "class": "887",
+    "description": "Classical Greek humor and satire"
+  },
+  {
+    "class": "888",
+    "description": "Classical Greek miscellaneous writings"
+  },
+  {
+    "class": "889",
+    "description": "Modern Greek literature"
+  },
+  {
+    "class": "890",
+    "description": "Literatures of other specific languages and language families"
+  },
+  {
+    "class": "891",
+    "description": "East Indo-European and Celtic literatures"
+  },
+  {
+    "class": "892",
+    "description": "Afro-Asiatic literatures"
+  },
+  {
+    "class": "893",
+    "description": "Non-Semitic Afro-Asiatic literatures"
+  },
+  {
+    "class": "894",
+    "description": "Literatures of Altaic, Uralic, Hyperborean, Dravidian languages; literatures of miscellaneous languages of South Asia"
+  },
+  {
+    "class": "895",
+    "description": "Literatures of East and Southeast Asia"
+  },
+  {
+    "class": "896",
+    "description": "African literatures"
+  },
+  {
+    "class": "897",
+    "description": "Literatures of North American native languages"
+  },
+  {
+    "class": "898",
+    "description": "Literatures of South American native languages"
+  },
+  {
+    "class": "899",
+    "description": "Literatures of non-Austronesian languages of Oceania, of Austronesian languages, of miscellaneous languages"
+  },
+  {
+    "class": "900",
+    "description": "History, geography, and auxiliary disciplines"
+  },
+  {
+    "class": "901",
+    "description": "Philosophy and theory of history"
+  },
+  {
+    "class": "902",
+    "description": "Miscellany of history"
+  },
+  {
+    "class": "903",
+    "description": "Dictionaries, encyclopedias, concordances of history"
+  },
+  {
+    "class": "904",
+    "description": "Collected accounts of events"
+  },
+  {
+    "class": "905",
+    "description": "Serial publications of history"
+  },
+  {
+    "class": "906",
+    "description": "Organizations and management of history"
+  },
+  {
+    "class": "907",
+    "description": "Education, research, related topics of history"
+  },
+  {
+    "class": "908",
+    "description": "History with respect to groups of people"
+  },
+  {
+    "class": "909",
+    "description": "World history"
+  },
+  {
+    "class": "910",
+    "description": "Geography and travel"
+  },
+  {
+    "class": "911",
+    "description": "Historical geography"
+  },
+  {
+    "class": "912",
+    "description": "Graphic representations of surface of Earth and of extraterrestrial worlds"
+  },
+  {
+    "class": "913",
+    "description": "Geography of and travel in the ancient world"
+  },
+  {
+    "class": "914",
+    "description": "Geography of and travel in Europe"
+  },
+  {
+    "class": "915",
+    "description": "Geography of and travel in Asia"
+  },
+  {
+    "class": "916",
+    "description": "Geography of and travel in Africa"
+  },
+  {
+    "class": "917",
+    "description": "Geography of and travel in North America"
+  },
+  {
+    "class": "918",
+    "description": "Geography of and travel in South America"
+  },
+  {
+    "class": "919",
+    "description": "Geography of and travel in Australasia, Pacific Ocean islands, Atlantic Ocean islands, Arctic islands, Antarctica, and on extraterrestrial worlds"
+  },
+  {
+    "class": "920",
+    "description": "Biography, genealogy, insignia"
+  },
+  {
+    "class": "929",
+    "description": "Genealogy, names, insignia"
+  },
+  {
+    "class": "930",
+    "description": "History of ancient world to c. 499"
+  },
+  {
+    "class": "931",
+    "description": "China to 420"
+  },
+  {
+    "class": "932",
+    "description": "Egypt to 640"
+  },
+  {
+    "class": "933",
+    "description": "Palestine to 70"
+  },
+  {
+    "class": "934",
+    "description": "South Asia to 647"
+  },
+  {
+    "class": "935",
+    "description": "Mesopotamia and Iranian Plateau to 637"
+  },
+  {
+    "class": "936",
+    "description": "Europe north and west of Italian Peninsula to c. 499"
+  },
+  {
+    "class": "937",
+    "description": "Italy and adjacent territories to 476"
+  },
+  {
+    "class": "938",
+    "description": "Greece to 323"
+  },
+  {
+    "class": "939",
+    "description": "Other parts of ancient world"
+  },
+  {
+    "class": "940",
+    "description": "History of Europe"
+  },
+  {
+    "class": "941",
+    "description": "British Isles"
+  },
+  {
+    "class": "942",
+    "description": "England and Wales"
+  },
+  {
+    "class": "943",
+    "description": "Germany and neighboring central European countries"
+  },
+  {
+    "class": "944",
+    "description": "France and Monaco"
+  },
+  {
+    "class": "945",
+    "description": "Italy, San Marino, Vatican City, Malta"
+  },
+  {
+    "class": "946",
+    "description": "Spain, Andorra, Gibraltar, Portugal"
+  },
+  {
+    "class": "947",
+    "description": "Russia and neighboring east European countries"
+  },
+  {
+    "class": "948",
+    "description": "Scandinavia"
+  },
+  {
+    "class": "949",
+    "description": "Other parts of Europe"
+  },
+  {
+    "class": "950",
+    "description": "History of Asia"
+  },
+  {
+    "class": "951",
+    "description": "China and adjacent areas"
+  },
+  {
+    "class": "952",
+    "description": "Japan"
+  },
+  {
+    "class": "953",
+    "description": "Arabian Peninsula and adjacent areas"
+  },
+  {
+    "class": "954",
+    "description": "India and neighboring south Asian countries"
+  },
+  {
+    "class": "955",
+    "description": "Iran"
+  },
+  {
+    "class": "956",
+    "description": "Middle East (near East)"
+  },
+  {
+    "class": "957",
+    "description": "Siberia (Asiatic Russia)"
+  },
+  {
+    "class": "958",
+    "description": "Central Asia"
+  },
+  {
+    "class": "959",
+    "description": "Southeast Asia"
+  },
+  {
+    "class": "960",
+    "description": "History of Africa"
+  },
+  {
+    "class": "961",
+    "description": "Tunisia and Libya"
+  },
+  {
+    "class": "962",
+    "description": "Egypt, Sudan, South Sudan"
+  },
+  {
+    "class": "963",
+    "description": "Ethiopia and Eritrea"
+  },
+  {
+    "class": "964",
+    "description": "Morocco, Ceuta, Melilla, Western Sahara, Canary Islands"
+  },
+  {
+    "class": "965",
+    "description": "Algeria"
+  },
+  {
+    "class": "966",
+    "description": "West Africa and offshore islands"
+  },
+  {
+    "class": "967",
+    "description": "Central Africa and offshore islands"
+  },
+  {
+    "class": "968",
+    "description": "South Africa and southern Africa"
+  },
+  {
+    "class": "969",
+    "description": "South Indian Ocean islands"
+  },
+  {
+    "class": "970",
+    "description": "History of North America"
+  },
+  {
+    "class": "971",
+    "description": "Canada"
+  },
+  {
+    "class": "972",
+    "description": "Mexico, Central America, West Indies, Bermuda"
+  },
+  {
+    "class": "973",
+    "description": "United States"
+  },
+  {
+    "class": "974",
+    "description": "Northeastern United States (New England and Middle Atlantic states)"
+  },
+  {
+    "class": "975",
+    "description": "Southeastern United States (South Atlantic states)"
+  },
+  {
+    "class": "976",
+    "description": "South central United States"
+  },
+  {
+    "class": "977",
+    "description": "North central United States"
+  },
+  {
+    "class": "978",
+    "description": "Western United States"
+  },
+  {
+    "class": "979",
+    "description": "Great Basin and Pacific Slope region of United States"
+  },
+  {
+    "class": "980",
+    "description": "History of South America"
+  },
+  {
+    "class": "981",
+    "description": "Brazil"
+  },
+  {
+    "class": "982",
+    "description": "Argentina"
+  },
+  {
+    "class": "983",
+    "description": "Chile"
+  },
+  {
+    "class": "984",
+    "description": "Bolivia"
+  },
+  {
+    "class": "985",
+    "description": "Peru"
+  },
+  {
+    "class": "986",
+    "description": "Colombia and Ecuador"
+  },
+  {
+    "class": "987",
+    "description": "Venezuela"
+  },
+  {
+    "class": "988",
+    "description": "Guiana"
+  },
+  {
+    "class": "989",
+    "description": "Paraguay and Uruguay"
+  },
+  {
+    "class": "990",
+    "description": "History of Australasia, Pacific Ocean islands, Atlantic Ocean islands, Arctic islands, Antarctica, extraterrestrial worlds"
+  },
+  {
+    "class": "993",
+    "description": "New Zealand"
+  },
+  {
+    "class": "994",
+    "description": "Australia"
+  },
+  {
+    "class": "995",
+    "description": "New Guinea and neighboring countries of Melanesia"
+  },
+  {
+    "class": "996",
+    "description": "Polynesia and other Pacific Ocean islands"
+  },
+  {
+    "class": "997",
+    "description": "Atlantic Ocean islands"
+  },
+  {
+    "class": "998",
+    "description": "Arctic islands and Antarctica"
+  },
+  {
+    "class": "999",
+    "description": "Extraterrestrial worlds"
+  }
+]
